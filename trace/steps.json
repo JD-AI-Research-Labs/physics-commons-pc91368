@@ -1,0 +1,36 @@
+{
+  "problem": "PC-91368",
+  "scope": "Selected technical tool input and output excerpts from the primary session, UTC. The compiler command also ran the binary. Entries three and four give the two output batches of the same run. Parallel sessions omitted.",
+  "events": [
+    {
+      "start_utc": "2026-12-30T01:26:00.778Z",
+      "input_excerpt": "python3.11 -IB ranks.py",
+      "returned_utc": "2026-12-30T01:26:01.226Z",
+      "output_excerpt": "Full-rank triple pairs in H3 and H4: 15 10\nH4 normals, orthogonal pairs and final line verified."
+    },
+    {
+      "start_utc": "2026-12-30T01:26:00.778Z",
+      "input_excerpt": "shasum -a 256 check.cpp ranks.py proof.md high.md",
+      "returned_utc": "2026-12-30T01:26:01.226Z",
+      "output_excerpt": "75905bc03f7117ce22d2e302ac9cda573da0f135523dc82e74add367f88680bb  check.cpp\nfe62a6e36b3fbd4145a517dde09305ef8df087115058a0d800584f5ef84d7c0b  ranks.py\nf975b5d113a98b80766b528483456bbe2db5c31d7c6b68c6d15ae6bb854803e6  proof.md\ndd9986a0a81a404e5038586036265f60b507e2fcee0037dad63526ea235fae73  high.md"
+    },
+    {
+      "start_utc": "2026-12-30T01:26:00.778Z",
+      "input_excerpt": "c++ -O3 -Wall -Wextra -pedantic -std=c++20 check.cpp",
+      "returned_utc": "2026-12-30T01:26:51.214Z",
+      "output_excerpt": "1 bases, 1 families, 1 nodes, max 1\n2 bases, 4 families, 4 nodes, max 1\n3 bases, 17 families, 17 nodes, max 1\n4 bases, 95 families, 95 nodes, max 1\n5 bases, 453 families, 574 nodes, max 8\n6 bases, 2933 families, 5607094 nodes, max 1982785\n7 bases, 14399 families, 3714917 nodes, max 867336\n8 bases, 28453 families, 2226307 nodes, max 1811598"
+    },
+    {
+      "start_utc": "2026-12-30T01:26:00.778Z",
+      "input_excerpt": "diff -u expected.txt",
+      "returned_utc": "2026-12-30T01:26:54.530Z",
+      "output_excerpt": "9 bases, 14243 families, 44555 nodes, max 123\n10 bases, 1909 families, 3410 nodes, max 62\n11 bases, 118 families, 173 nodes, max 23\n12 bases, 7 families, 29 nodes, max 23\nNo extensions remain.\nMatched all 12 levels."
+    },
+    {
+      "start_utc": "2026-12-30T01:26:07.316Z",
+      "input_excerpt": "awk '/bases,/{n+=$3;s+=$5}END{print n,s}' expected.txt",
+      "returned_utc": "2026-12-30T01:26:07.583Z",
+      "output_excerpt": "62632 11597176"
+    }
+  ]
+}

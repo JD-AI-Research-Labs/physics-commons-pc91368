@@ -1,0 +1,11 @@
+# Work record
+
+30 December 2026, Vienna time. Compared the proposal and its cited preprint with the public submission list. The restriction on maximum degree at order 19 suggested studying whole families of bases. A lower bound in arbitrary complex coordinates would apply outside the finite pools used for constructing examples.
+
+1. Classified the small overlaps at maximum degree seven and developed the trace extension for three more bases. Switched to incidence generation to get past order 19. Branching on extra orthogonalities is needed even when all bases are known.
+2. Tested up to 20 rays. Discarded an early shortcut that credited residual choices before additional conflicts were ruled out. The final verifier does not use this shortcut. Checked all levels without it. The two enumeration methods found the same 1,327 incidence types with at least two bases at degree at most eight.
+3. At 21 rays used the extra geometry of the five completion planes. At 22 rays added the constraint from the inherited pair and checked every pair of triple spans by integer minors.
+4. The first low-degree search at order 22 left an eight-basis obstruction. Checked the dimensions needed for a triple and its common neighbours. After adding this test, reran the entire degree-nine search. The complete verifier is included.
+5. As a cross-check, a second local implementation generated all choices of old labels for a new basis without grouping equivalent rays first. It compared explicit permutations of basis rows and sorted column multisets. It tried 1,589,423,337 extensions, with 4,155,920 passing its filters before isomorphism reduction. All level counts agreed. Its separate branch search with the dimension check covered the 62,631 families with at least two bases in 14,318,713 nodes. These exploratory totals are supplementary. The reproducible proof relies on the included verifier alone and the stated external results.
+
+An exploratory search allowing maximum degree ten at order 22 was incomplete. A search limit and an abstract graph surviving some filters provide no evidence for a realisable Kochen–Specker set. The outstanding case has eleven rays outside the closed neighbourhood of a maximum-degree vertex.

@@ -1,0 +1,13 @@
+1 bases, 1 families, 1 nodes, max 1
+2 bases, 4 families, 4 nodes, max 1
+3 bases, 17 families, 17 nodes, max 1
+4 bases, 95 families, 95 nodes, max 1
+5 bases, 453 families, 574 nodes, max 8
+6 bases, 2933 families, 5607094 nodes, max 1982785
+7 bases, 14399 families, 3714917 nodes, max 867336
+8 bases, 28453 families, 2226307 nodes, max 1811598
+9 bases, 14243 families, 44555 nodes, max 123
+10 bases, 1909 families, 3410 nodes, max 62
+11 bases, 118 families, 173 nodes, max 23
+12 bases, 7 families, 29 nodes, max 23
+No extensions remain.
